@@ -3,8 +3,8 @@ import 'package:http/http.dart' as http;
 
 class ApiService {
   // static const String baseUrl = "http://localhost:5000/api/user";
-  // static const String baseUrl = "http://10.0.2.2:5000/api/user";
-  static const String baseUrl = "http://192.168.100.6:5000/api/user";
+  static const String baseUrl = "http://10.0.2.2:5000/api/user";
+  // static const String baseUrl = "http://192.168.100.6:5000/api/user";
 
   static Future<Map<String, dynamic>> login(
       String email, String password) async {
